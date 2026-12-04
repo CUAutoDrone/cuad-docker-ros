@@ -29,7 +29,7 @@ jobs:
   docker-push-validate:
     needs:
       - preset-variables
-    uses: docker/github-builder/.github/workflows/bake.yml@02ccc51e26beaa9507db1f2a0103f3d9c8c1c16a # v1
+    uses: docker/github-builder/.github/workflows/bake.yml@f1e02f7accba8f43fdf01d394481117d20ab8673 # v1
     permissions:
       contents: read
       id-token: write
@@ -52,7 +52,7 @@ jobs:
     needs: 
       - preset-variables
       - docker-push-validate
-    uses: docker/github-builder/.github/workflows/bake.yml@02ccc51e26beaa9507db1f2a0103f3d9c8c1c16a # v1
+    uses: docker/github-builder/.github/workflows/bake.yml@f1e02f7accba8f43fdf01d394481117d20ab8673 # v1
     permissions:
       contents: read
       packages: write
