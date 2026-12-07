@@ -62,7 +62,7 @@ jobs:
         default=ubuntu-latest
         linux/arm64=ubuntu-26.04-arm
       cache: true
-      cache-mode: max
+      cache-mode: min
       output: image
       push: true
       sbom: true
